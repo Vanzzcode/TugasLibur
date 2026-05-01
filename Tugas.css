@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+body {
+  background: #121212;
+  color: #EAEAEA;
+  margin: 0;
+}
+
+h1 {
+  font-family: 'Bebas Neue', sans-serif;
+  letter-spacing: 2px;
+  display: flex;
+  justify-content: center;
+  background: cyan;
+  color: black;
+  font-size: clamp(10px, 7vw, 40vw);
+}
+
+p {
+  margin: 10px;
+  text-align: center;
+  font-size: clamp(10px, 4vw, 40vw);
+}
+
+.vc video {
+  margin: 11%;
+  border-radius: 5px;
+  width: 77%;
+}
+
+a {
+  color: gray;
+}
+
+.foot {
+  margin-top: 10%;
+}
+
+.garis {
+  color: cyan;
+}
+
+button,
+.class {
+  background: cyan;
+  border: none;
+  margin-left: 11%;
+  width: 77vw;
+  height: 4vh;
+  padding: 3px;
+  border-radius: 10px;
+  font-family: 'Bebas Neue';
+  font-size: 20px;
+  box-shadow: 0 5px 5px black;
+  font-size: clamp(10px, 5vw, 40vw);
+  transition: 0.3s;
+}
+
+button:hover,
+.class:hover {
+  box-shadow: 0 5px 5px white;
+  transform: scale(0.98);
+}
+
+.class {
+  margin-top: 10px;
+  font-size: clamp(10px, 5vw, 40vw);
+}
